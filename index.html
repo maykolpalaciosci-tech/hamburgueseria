@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Burguesía | Hamburguesas Gourmet Premium</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Descubre la experiencia gourmet de La Burguesía. Disfruta de nuestras 6 categorías con 36 hamburguesas exclusivas, preparadas con carne de res madurada e ingredientes frescos.">
+  <meta name="keywords" content="hamburguesa, gourmet, restaurant, comida rapida, burguesia, papas fritas, malteadas">
+  <meta name="author" content="La Burguesía">
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO (HEADER) -->
+  <header class="header">
+    <div class="container header-container">
+      <!-- Menú Hamburger Móvil -->
+      <button class="hamburger" id="hamburger-menu" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Logotipo -->
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2C8.43 2 5.23 3.54 3 6.01L12 22L21 6.01C18.77 3.54 15.57 2 12 2ZM12 5C13.1 5 14 5.9 14 7C14 8.1 13.1 9 12 9C10.9 9 10 8.1 10 7C10 5.9 10.9 5 12 5ZM12 18.25L7.5 10.25H16.5L12 18.25Z"/>
+        </svg>
+        <span>LA BURGUESÍA</span>
+      </a>
+
+      <!-- Navegación de Escritorio -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html" class="nav-link active">Inicio</a>
+        <a href="categorias.html" class="nav-link">Categorías</a>
+        <a href="novedades.html" class="nav-link">Novedades</a>
+        <a href="ofertas.html" class="nav-link">Ofertas</a>
+        <a href="contacto.html" class="nav-link">Contacto</a>
+      </nav>
+
+      <!-- Iconos de Acción -->
+      <div class="header-actions">
+        <!-- Alternar Tema -->
+        <button class="action-btn theme-toggle-btn" id="theme-toggle" aria-label="Cambiar modo de color">
+          <svg class="sun-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zM7.05 18.01c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06z"/>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+            <path d="M12.3 22h-.1c-5.4 0-9.8-4.5-9.8-9.8 0-4.7 3.3-8.8 7.8-9.7.5-.1 1 .3 1 .8s-.2.9-.7 1.1c-3 1-5.1 3.8-5.1 7.1 0 4.1 3.4 7.5 7.6 7.5 2.9 0 5.6-1.7 6.9-4.4.2-.5.8-.7 1.3-.5.5.2.7.8.5 1.3C21.8 19.3 17.3 22 12.3 22z"/>
+          </svg>
+        </button>
+        <!-- Perfil (Mocked link) -->
+        <a href="contacto.html" class="action-btn" aria-label="Mi cuenta/Contacto">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/>
+          </svg>
+        </a>
+        <!-- Carrito de Compras -->
+        <button class="action-btn open-cart-btn" aria-label="Abrir carrito de compras">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PANEL LATERAL DEL CARRITO DE COMPRAS -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3 class="cart-title">Tu Pedido</h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Cerrar carrito">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/>
+        </svg>
+      </button>
+    </div>
+    
+    <!-- Contenedor dinámico de items -->
+    <div class="cart-items" id="cart-items-container">
+      <!-- Se llena dinámicamente con main.js -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span class="cart-total-label">Subtotal:</span>
+        <span class="cart-total-value" id="cart-total-value">S/. 0.00</span>
+      </div>
+      <button class="btn btn-primary" id="checkout-btn" style="width: 100%;">
+        Continuar con el Pago
+      </button>
+    </div>
+  </aside>
+
+  <!-- SLIDER PRINCIPAL (HERO SLIDER) -->
+  <section class="hero-slider" id="hero-slider">
+    <div class="slider-container">
+      
+      <!-- Slide 1 (Gourmet Smash Burger) -->
+      <div class="slide active" style="background-image: url('assets/images/gourmet_burger_hero.png');">
+        <div class="slide-content">
+          <h1 class="slide-title">Sabor en su Máxima Expresión</h1>
+          <p class="slide-subtitle">Hamburguesas premium elaboradas con ingredientes seleccionados y carne de res 100% madurada.</p>
+          <a href="categorias.html" class="btn btn-primary">Ver Colección</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 (Crispy Chicken Burger) -->
+      <div class="slide" style="background-image: url('assets/images/crispy_chicken_hero.png');">
+        <div class="slide-content">
+          <h2 class="slide-title">Crujiente e Irresistible</h2>
+          <p class="slide-subtitle">Pechuga marinada en buttermilk y frita a la perfección dorada.</p>
+          <a href="categorias.html#pollo" class="btn btn-primary">Ver Colección</a>
+        </div>
+      </div>
+
+      <!-- Slide 3 (Gourmet Combo) -->
+      <div class="slide" style="background-image: url('assets/images/burger_combo_hero.png');">
+        <div class="slide-content">
+          <h2 class="slide-title">Combos que Conquistan</h2>
+          <p class="slide-subtitle">Acompaña tus hamburguesas favoritas con nuestras papas trufadas y bebidas premium.</p>
+          <a href="ofertas.html" class="btn btn-primary">Ver Colección</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Controles Flechas -->
+    <button class="slider-arrow arrow-prev" aria-label="Diapositiva anterior">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+      </svg>
+    </button>
+    <button class="slider-arrow arrow-next" aria-label="Siguiente diapositiva">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+      </svg>
+    </button>
+
+    <!-- Indicadores de línea/puntos del diseño de referencia -->
+    <div class="slider-indicators">
+      <!-- Se generan en main.js -->
+    </div>
+  </section>
+
+  <!-- SECCIÓN: NUESTRA FILOSOFÍA -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Lo que nos hace únicos</span>
+        <h2 class="section-title">Nuestra Filosofía de Sabor</h2>
+      </div>
+
+      <div class="features-grid">
+        <!-- Card 1 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Ingredientes Seleccionados</h3>
+          <p class="feature-desc">Carne de res 100% de origen local y controlado, vegetales cosechados diariamente y panes brioche artesanales horneados cada mañana.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.9-1.9C9.22 19.64 10.57 20 12 20c4.97 0 9-4.03 9-9s-4.03-9-9-9zm0 15c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm1-9h-2v3H8v2h3v3h2v-3h3v-2h-3V9z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Cocción al Carbón</h3>
+          <p class="feature-desc">Preparadas a mano con la técnica smash o cocidas a la parrilla sobre piedra volcánica para sellar los jugos y retener todo el sabor ahumado.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zm-14 9c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm0-3c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3zm12 3c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm2.5-6H17V9h3.5l1 2.5z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Servicio Premium en Casa</h3>
+          <p class="feature-desc">Empaques ecológicos térmicos diseñados para mantener la temperatura y textura perfecta de tu hamburguesa hasta que llegue a tu puerta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: DESTACADOS DE LA SEMANA -->
+  <section class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Favoritos de la casa</span>
+        <h2 class="section-title">Destacados de la Semana</h2>
+      </div>
+
+      <div class="products-grid">
+        <!-- Destacado 1 (La Trufada) -->
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=600&q=80" alt="La Trufada" class="product-img" loading="lazy">
+            <span class="badge badge-gold product-tag">Premium</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">La Trufada</h3>
+            <p class="product-desc">Carne dry-aged de 200g, mayonesa artesanal de trufa negra, hongos silvestres salteados y crujiente de parmesano.</p>
+            <div class="product-footer">
+              <span class="product-price">S/. 15.90</span>
+              <button class="add-to-cart-btn" onclick="addToCart('c2_p1')" title="Añadir al carrito">
+                <svg viewBox="0 0 24 24">
+                  <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destacado 2 (Doble Smash Bacon) -->
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80" alt="Doble Smash Bacon" class="product-img" loading="lazy">
+            <span class="badge badge-gold product-tag">Popular</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Doble Smash Bacon</h3>
+            <p class="product-desc">Dos carnes smash crujientes, doble queso cheddar, tocino ahumado, pepinillos y salsa smash especial.</p>
+            <div class="product-footer">
+              <span class="product-price">S/. 11.50</span>
+              <button class="add-to-cart-btn" onclick="addToCart('c1_p2')" title="Añadir al carrito">
+                <svg viewBox="0 0 24 24">
+                  <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destacado 3 (Crispy Chicken) -->
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=600&q=80" alt="Crispy Chicken" class="product-img" loading="lazy">
+            <span class="badge badge-gold product-tag">Recomendada</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Crispy Chicken</h3>
+            <p class="product-desc">Pechuga marinada en buttermilk y super crujiente, coleslaw fresca, pepinillos dulces y mayonesa picante.</p>
+            <div class="product-footer">
+              <span class="product-price">S/. 9.90</span>
+              <button class="add-to-cart-btn" onclick="addToCart('c3_p1')" title="Añadir al carrito">
+                <svg viewBox="0 0 24 24">
+                  <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: BANNER EXPERIENCIA (PROMO BANNER) -->
+  <section class="section">
+    <div class="container">
+      <div class="promo-banner">
+        <div class="promo-grid">
+          <!-- Text Info -->
+          <div>
+            <span class="promo-tag">EDICIÓN LIMITADA</span>
+            <h3 class="promo-title">Gourmet de Cabra: La Fusión Perfecta</h3>
+            <p class="promo-desc">Disfruta de la sofisticación en un bocado: una hamburguesa excepcional que equilibra el sabor intenso del queso de cabra caramelizado con la dulzura de la cebolla caramelizada, rúcula fresca y un toque sutil de miel sobre pan brioche artesanal.</p>
+            <a href="categorias.html#gourmet" class="btn btn-gold">Probar Ahora</a>
+          </div>
+          <!-- Banner Image -->
+          <div class="promo-image">
+            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=600&q=80" alt="Hamburguesa de Cabra">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: TESTIMONIOS -->
+  <section class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Nuestros clientes opinan</span>
+        <h2 class="section-title">La Experiencia en sus Palabras</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonio 1 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <!-- 5 estrellas -->
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="testimonial-text">"¡La Trufada es de otro planeta! La carne dry-aged tiene un sabor intenso espectacular y la mayonesa trufada está perfectamente equilibrada. Se ha convertido en mi hamburguesa favorita."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=faces" alt="Carlos Mendoza" class="author-img">
+            <div>
+              <h4 class="author-name">Carlos Mendoza</h4>
+              <span class="author-role">Critico Gastronómico</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 2 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="testimonial-text">"La propuesta vegana es asombrosa. Pedí la Beyond Classic y tiene una textura increíble, el queso funde de maravilla y el pan de brioche vegano es sumamente tierno."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=faces" alt="Sofía Ortega" class="author-img">
+            <div>
+              <h4 class="author-name">Sofía Ortega</h4>
+              <span class="author-role">Cliente Fiel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 3 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="testimonial-text">"El delivery a casa es impecable. Llega caliente, el pan no se humedece gracias a su empaque especial y las patatas rústicas trufadas conservan el toque crocante."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=faces" alt="Mateo Silva" class="author-img">
+            <div>
+              <h4 class="author-name">Mateo Silva</h4>
+              <span class="author-role">Aficionado de las Burgers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA (FOOTER) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Columna 1 -->
+        <div class="footer-column">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C8.43 2 5.23 3.54 3 6.01L12 22L21 6.01C18.77 3.54 15.57 2 12 2ZM12 5C13.1 5 14 5.9 14 7C14 8.1 13.1 9 12 9C10.9 9 10 8.1 10 7C10 5.9 10.9 5 12 5ZM12 18.25L7.5 10.25H16.5L12 18.25Z"/>
+            </svg>
+            <span>LA BURGUESÍA</span>
+          </a>
+          <p class="footer-desc">Hamburguesería Gourmet de primera categoría. Elevamos el concepto clásico de comida rápida a una experiencia de alta cocina artesanal.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 2h-2.5A3.5 3.5 0 0 0 12 8.5V11h-2v3h2v7h3v-7h3v-3h-3V9a1 1 0 0 1 1-1h2V5z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.8 2a3.8 3.8 0 0 0-3.8 3.8v8.4A3.8 3.8 0 0 0 7 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 15.4 4H7m5 3a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m4.75-.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.52 8.52 0 0 1-5.3 1.83c-.35 0-.69-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.5 20.33 8.8c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.24z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna 2 -->
+        <div class="footer-column">
+          <h3>Navegación</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="categorias.html">Menú / Categorías</a></li>
+            <li><a href="novedades.html">Novedades</a></li>
+            <li><a href="ofertas.html">Ofertas Especiales</a></li>
+            <li><a href="contacto.html">Contacto y Sedes</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3 -->
+        <div class="footer-column">
+          <h3>Contacto</h3>
+          <div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>Av. de la Gastronomía 456, Gourmet City</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <span>+57 300 123 4567</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>pedidos@laburguesia.com</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna 4 -->
+        <div class="footer-column">
+          <h3>Suscríbete</h3>
+          <p class="footer-desc" style="margin-bottom: 15px;">Recibe promociones exclusivas, noticias y lanzamientos de nuevas hamburguesas.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('¡Gracias por suscribirte!'); this.reset();">
+            <input type="email" placeholder="Tu correo electrónico" class="newsletter-input" required>
+            <button type="submit" class="newsletter-btn" aria-label="Suscribirse">
+              <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 La Burguesía Gourmet. Todos los derechos reservados.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Política de Privacidad</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
